@@ -1,6 +1,6 @@
 # Hi 👋, I'm Ashvendra Rajpoot  
 
-🎓 3rd Year B.Tech Student at GL Bajaj Institute of Technology, Greater Noida  
+🎓 4th Year B.Tech Student at GL Bajaj Institute of Technology, Greater Noida  
 💻 Passionate about **Machine Learning**, **Web Development**, and **Problem Solving**  
 📊 Active on **LeetCode** and building real-world projects  
 🌱 Currently learning **Deep Learning & Full-Stack Development**  
